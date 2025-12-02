@@ -1,0 +1,12 @@
+name: 01 Basics first-workflow
+
+
+on:
+  workflow_dispatch
+
+jobs:
+  print-hello-world:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Hello World
+        run: echo "Hello, World!"
